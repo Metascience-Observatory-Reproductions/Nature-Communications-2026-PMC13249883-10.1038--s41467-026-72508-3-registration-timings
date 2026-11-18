@@ -11,6 +11,10 @@
 
 Rohit Jena, Pratik Chaudhari, James C. Gee. "Adaptive Riemannian optimization for multi-scale diffeomorphic matching". *Nature Communications* 17, article 4774 (2026). DOI: [10.1038/s41467-026-72508-3](https://doi.org/10.1038/s41467-026-72508-3). Europe PMC: [PMC13249883](https://europepmc.org/article/PMC/PMC13249883).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The supplementary file `41467_2026_72508_MOESM4_ESM.xlsx` is labelled "Source Data" in the article's XML, and the Data availability section says "Source data are provided with this paper." Its sheets `timings_brain__ibsr18` (306 rows), `timings_brain__cumc12` (132), `timings_brain__mgh10` (90) and `timings_brain__lpba40` (1,560) list one registration per row (`fixed_id`, `moving_id`) with the columns `ants_time_s`, `greedy_gpu_time_s`, `syn_gpu_time_s`, `greedy_cpu_time_s` and `syn_cpu_time_s`. The row counts equal the n quoted in the Fig. 2 caption ("IBSR18 (n = 306), CUMC12 (n = 132), MGH10 (n = 90), and LPBA40 (n = 1560)").
@@ -174,7 +178,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "R.J. and J.C.G. were supported by the National Institutes of Health (NIH) through grants R01-HL133889, U24-MH114827, RF1-MH124605, R01-EB031722, and U24-NS135568."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
